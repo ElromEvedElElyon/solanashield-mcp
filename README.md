@@ -1,5 +1,7 @@
 # SolanaShield MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-elromevedelelyon-solanashield-mcp-377d19ab/badge.svg)](https://www.tensorblock.co/mcp/servers/github-elromevedelelyon-solanashield-mcp-377d19ab)
+
 > AI-powered smart contract security for Solana programs via Model Context Protocol
 
 **SolanaShield** is a specialized MCP server that brings 40+ Solana vulnerability patterns to any AI assistant. It detects critical security issues in Anchor/Solana programs including missing owner checks, arbitrary CPI, PDA confusion, integer overflow, reentrancy, and more.
